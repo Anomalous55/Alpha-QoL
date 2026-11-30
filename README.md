@@ -43,6 +43,7 @@ As of the most recent version:
 - Added a GUI Scale Button.
 - Added a V-Sync button.
 - Added a Fullscreen Toggle.
+- Added an Entity Shadows Toggle.
 - Added a "Quit Game" Button to the main menu.
 - Added the ability to toggle the appearance of falling snow to a more unobtrusive texture.
 - Added the ability to toggle the "Minecraft Alpha 1.1.2_01" Version Overlay.
@@ -52,7 +53,7 @@ As of the most recent version:
 - Added F3+G Chunk Border Viewing Toggle.
 - Added F3+B Entity Hitbox/Viewpath Viewing Toggle.
 - Added the ability to edit signs.
-- Added a Statistics menu, accessible from the pause menu.
+- Added a Statistics menu, accessible from the pause menu, and a keybind ('P' by default).
 - Added a separate Kills tab displaying total mob kills and individual mob counts.
 - Added singleplayer commands:
   - `/help` — Displays available commands and their usage.
@@ -65,7 +66,7 @@ As of the most recent version:
 
 ### Tweaks
 
-- The game will now use your Minecraft Skin, including those of you with Slim Skins.
+- The game will now use your Minecraft Skin, including those of you with Slim Skins, and your Cape.
 - The world height limit has been raised to 256.
 - A completely revamped controls menu with far more customization.
 - A completely revamped World menu, allowing you to have more than 5 worlds, rename them, and reorder them from the menu.
@@ -87,7 +88,9 @@ As of the most recent version:
 - Double slabs now drop both slabs when broken.
 - Double slabs can be made with a solid block above them.
 - Fences can be placed on top of other fences, and without a solid block beneath them.
+- Pressure Plates can be placed on top of fences.
 - Pressure Plates, Bookshelves, and Stairs now properly drop themselves when broken.
+- Snow will accumulate on leaves regardless of graphical setting.
 - Made the UI a little bit snappier (by fixing a bug where player inputs were skipped).
 - Music now plays more often (Music is still semi-random with intervals of about 10-15 minutes instead of 20-25 minutes).
 - Furnaces will now drop their contents when broken.
@@ -114,7 +117,9 @@ As of the most recent version:
 - Fixed blocks and other non-damageable items incorrectly displaying durability information and durability bars.
 - Fixed interactions passing through doors and torches when viewed up close.
 - Fixed a crash caused by invalid chunk-sorting comparisons, which could occur when switching third-person camera modes.
+- Fixed a bug where the crosshair appeas uneven or distorted at certain resolutions.
 - Fixed a bug where sneaking and reloading the world would cause you to fall through blocks.
+- Fixed a bug where mob brightness changes incorrectly while bobbing at the surface of water by sampling light at eye level.
 - Fixed a bug where pressing a movement key and the Inventory key at the same time would cause you to move until the game is paused.
 - Fixed a bug where levers disappear when broken by water flowing from above.
 - Fixed a bug where liquids would be placed when interacting with a block.
@@ -124,6 +129,7 @@ As of the most recent version:
 - Fixed a bug where mobs can spawn on leaves with fast graphics enabled.
 - Fixed the ingame score displaying the color literal. (No changes to how score is awarded (It isn't))
 - Fixed the hitbox of stairs.
+- Prevented recursive lighting-queue processing and preserved queued updates if processing is interrupted by an error.
 - Fixed a session.lock bug on OS's with aggressive CPU Schedulers.
 - Fixed a crash when placing a Sign on a Cactus.
 - Fixed torch placement when snow and a ledge are present.
