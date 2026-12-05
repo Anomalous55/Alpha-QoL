@@ -97,7 +97,7 @@ As of the most recent version:
 - Furnaces will not consume the bucket when lava is used as fuel.
 - Furnaces now have input validation.
 - The little spinning mob has been returned to spawners.
-- TNT Explosions now drop more blocks.
+- TNT Explosions now drop a more accurate amount of blocks.
 - Removed the deprecated 'Tutorial World' Button from the Main Menu.
 - Throttled Chunk Updates when new chunks are not being rendered to prevent the main thread from overloading.
 - Replaced the lookup table used to calculate certain values with a smaller, more optimized version.
@@ -114,10 +114,9 @@ As of the most recent version:
 - Fixed Slime Chunk generation.
 - Fixed a bug where multiple item shadows would render while Fancy Graphics are enabled.
 - Fixed inventory item icon draw layers.
-- Fixed blocks and other non-damageable items incorrectly displaying durability information and durability bars.
 - Fixed interactions passing through doors and torches when viewed up close.
 - Fixed a crash caused by invalid chunk-sorting comparisons, which could occur when switching third-person camera modes.
-- Fixed a bug where the crosshair appeas uneven or distorted at certain resolutions.
+- Fixed a bug where the crosshair appears uneven or distorted at certain resolutions.
 - Fixed a bug where sneaking and reloading the world would cause you to fall through blocks.
 - Fixed a bug where mob brightness changes incorrectly while bobbing at the surface of water by sampling light at eye level.
 - Fixed a bug where pressing a movement key and the Inventory key at the same time would cause you to move until the game is paused.
