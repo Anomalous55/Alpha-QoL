@@ -88,7 +88,7 @@ As of the most recent version:
 - Double slabs now drop both slabs when broken.
 - Double slabs can be made with a solid block above them.
 - Fences can be placed on top of other fences, and without a solid block beneath them.
-- Pressure Plates can be placed on top of fences.
+- Pressure Plates can be placed on top of fences without requiring a glitch.
 - Pressure Plates, Bookshelves, and Stairs now properly drop themselves when broken.
 - Snow will accumulate on leaves regardless of graphical setting.
 - Made the UI a little bit snappier (by fixing a bug where player inputs were skipped).
