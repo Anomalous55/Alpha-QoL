@@ -22,7 +22,7 @@ Minecraft Alpha 1.1.2_01 is an incomplete version. The limitations and constrain
 
 While there are existing mods that address these issues, many introduce additional mechanics or major gameplay changes that go beyond the scope of a minimal fix.
 
-This project aims to provide **minimal improvement**, focused strictly on small quality-of-life fixes meant to reduce tedium without adding any new gameplay features, implementing any of the various unused assets, or meaningfully compromising the vanilla experience, leaving room for player ingenuity to overcome the difficulty.
+This project aims to provide **minimal improvement**, focused strictly on small quality-of-life fixes meant to reduce tedium without adding any new gameplay features, implementing any of the various unused assets, or meaningfully compromising the vanilla experience, leaving room for player ingenuity to overcome the difficulty. Any gameplay tweaks (with the exception of backend optimization and several bug fixes) are also strictly **optional**! You can use a menu to toggle the gameplay tweaks added by this mod.
 
 ## Features
 
@@ -63,11 +63,12 @@ As of the most recent version:
   - `/save` — Saves the world.
 - Added command history and Tab completion to singleplayer chat.
 - Added mouse-wheel scrolling through older chat messages.
+- Added several tweaks menus to toggle all of the various gameplay changes added by this mod.
 
 ### Tweaks
 
-- The game will now use your Minecraft Skin, including those of you with Slim Skins, and your Cape.
-- The world height limit has been raised to 256.
+- The game will now use your Minecraft Skin, including those of you with Slim Skins, and your Cape. Outer skin layers can be toggled.
+- The world height limit has been raised to 256, with the option to generate 128 tall worlds as well..
 - A completely revamped controls menu with far more customization.
 - A completely revamped World menu, allowing you to have more than 5 worlds, rename them, and reorder them from the menu.
 - Normal and Snowy world types are selectable upon world creation.
@@ -82,17 +83,18 @@ As of the most recent version:
 - Crafting recipe yields of Signs, Ladders, and Fences have been increased.
 - Pickaxes, axes, and spades now correctly break their intended blocks.
 - Buffed recipe returns for Signs, Fences, and Ladders.
-- Clay is now 10% more common.
+- Clay is now 10% more common, if the option is selected from the world creation menu..
 - Saddled Pigs will now drop their saddle when killed.
 - Chickens now have a larger, more accurate hitbox.
 - Double slabs now drop both slabs when broken.
 - Double slabs can be made with a solid block above them.
+- Double slabs now eject items when that are stuck inside them.
 - Fences can be placed on top of other fences, and without a solid block beneath them.
 - Pressure Plates can be placed on top of fences without requiring a glitch.
 - Pressure Plates, Bookshelves, and Stairs now properly drop themselves when broken.
 - Snow will accumulate on leaves regardless of graphical setting.
 - Made the UI a little bit snappier (by fixing a bug where player inputs were skipped).
-- Music now plays more often (Music is still semi-random with intervals of about 10-15 minutes instead of 20-25 minutes).
+- Music frequency can now be adjusted to your liking.
 - Furnaces will now drop their contents when broken.
 - Furnaces will not consume the bucket when lava is used as fuel.
 - Furnaces now have input validation.
@@ -107,8 +109,8 @@ As of the most recent version:
 ### Bug Fixes
 
 - Fixed the Leaf Decay Bug.
-- Fixed a bug where Ore Generation is biased towards the positive coordinates.
-- Fixed caves being cut off along Chunk Borders.
+- Fixed a bug where Ore Generation is biased towards the positive coordinates [Optional].
+- Fixed caves being cut off along Chunk Borders [Optional].
 - Fixed the placement orientation of stairs, furnaces, chests, and double chests.
 - Fixed Mob Spawn Behavior, no longer biased towards the southeast of a chunk.
 - Fixed Slime Chunk generation.
@@ -128,6 +130,7 @@ As of the most recent version:
 - Fixed a bug where mobs can spawn on leaves with fast graphics enabled.
 - Fixed the ingame score displaying the color literal. (No changes to how score is awarded (It isn't))
 - Fixed the hitbox of stairs.
+- Prevented an exception by removing the asset downloading routine from game startup.
 - Prevented recursive lighting-queue processing and preserved queued updates if processing is interrupted by an error.
 - Fixed a session.lock bug on OS's with aggressive CPU Schedulers.
 - Fixed a crash when placing a Sign on a Cactus.
