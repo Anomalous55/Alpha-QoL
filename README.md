@@ -130,6 +130,7 @@ As of the most recent version:
 - Fixed a bug where mobs can spawn on leaves with fast graphics enabled.
 - Fixed the ingame score displaying the color literal. (No changes to how score is awarded (It isn't))
 - Fixed the hitbox of stairs.
+- Fixed a problem with unlit chunks.
 - Prevented an exception by removing the asset downloading routine from game startup.
 - Prevented recursive lighting-queue processing and preserved queued updates if processing is interrupted by an error.
 - Fixed a session.lock bug on OS's with aggressive CPU Schedulers.
